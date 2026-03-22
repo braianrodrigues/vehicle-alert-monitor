@@ -1,0 +1,10 @@
+pillow
+selenium
+requests
+pyautogui
+pyperclip
+keyboard
+bs4
+python-dotenv
+psutil
+webdriver-manager
